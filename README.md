@@ -1,0 +1,6 @@
+# Onepage do Correspondente
+
+- `v1_onepage_direcoes.html`: 6 direções de design com todos os clusters (Cadastro, Raio-X, Financeiro, Produção, Remuneração).
+- `v2_onepage.html`: só Dados cadastrais e Produção, com o bloco de dados `ONEPAGE_DADOS` no topo do arquivo, comentado com as colunas da consulta SQL.
+
+Abra o arquivo direto no navegador (não precisa de servidor).
