@@ -4,3 +4,4 @@
 - `v2_onepage.html`: só Dados cadastrais e Produção, com o bloco de dados `ONEPAGE_DADOS` no topo do arquivo, comentado com as colunas da consulta SQL.
 
 Abra o arquivo direto no navegador (não precisa de servidor).
+- `v3_onepage.html`: cabeçalho do Institucional (5) com o resto do Perfil (1), só cadastro e produção, com galeria de fotos da loja.
